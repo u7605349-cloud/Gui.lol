@@ -1,5 +1,3 @@
-local Rayfield = loadstring(game:HttpGet("https://[Log in to view URL]"))()
-
 local Window = Rayfield:CreateWindow({
    Name = "rayfield",
    Icon = 0,
@@ -18,8 +16,8 @@ local Window = Rayfield:CreateWindow({
    },
 
    Discord = {
-      Enabled = true,
-      Invite = "https://[Log in to view URL]",
+      Enabled = false,
+      Invite = "",
       RememberJoins = true
    },
 
@@ -31,7 +29,7 @@ local Window = Rayfield:CreateWindow({
       FileName = "Tyrbute",
       SaveKey = true,
       GrabKeyFromSite = true,
-      Key = {"https://[Log in to view URL]"}
+      Key = {"https://pastebin.com/raw/Y4g59WgP"}
    }
 })
 
